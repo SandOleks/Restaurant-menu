@@ -1,0 +1,101 @@
+
+[
+  {
+    "id": 1,
+    "title": "Грецький салат",
+    "description": "Свіжі овочі, сир фета, оливки, огірки та оливкова олія.",
+    "price": 160,
+    "image": "assets/images/greek_salad.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Крем-суп із грибів",
+    "description": "Ніжний вершковий суп із печериць із грінками.",
+    "price": 145,
+    "image": "assets/images/mushroom_soup.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Борщ український",
+    "description": "Традиційний український борщ зі сметаною та зеленню.",
+    "price": 130,
+    "image": "assets/images/borscht.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Стейк із курки",
+    "description": "Соковите куряче філе з ароматними спеціями та овочами.",
+    "price": 230,
+    "image": "assets/images/chicken_steak.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Лосось запечений",
+    "description": "Запечене філе лосося з лимоном та зеленню.",
+    "price": 320,
+    "image": "assets/images/salmon.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Паста Карбонара",
+    "description": "Паста з беконом, вершковим соусом і тертим сиром.",
+    "price": 190,
+    "image": "assets/images/carbonara.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Різото з грибами",
+    "description": "Вершкове різото з печерицями та пармезаном.",
+    "price": 210,
+    "image": "assets/images/risotto.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Картопля по-селянськи",
+    "description": "Запечена картопля зі спеціями та зеленню.",
+    "price": 90,
+    "image": "assets/images/potatoes.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Овочі гриль",
+    "description": "Асорті сезонних овочів, приготованих на грилі.",
+    "price": 120,
+    "image": "assets/images/grilled_vegetables.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Чізкейк",
+    "description": "Ніжний десерт із вершкового сиру на пісочній основі.",
+    "price": 120,
+    "image": "assets/images/cheesecake.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Тірамісу",
+    "description": "Італійський десерт із маскарпоне, кави та печива савоярді.",
+    "price": 140,
+    "image": "assets/images/tiramisu.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Лимонад",
+    "description": "Освіжаючий напій із лимона, м'яти та газованої води.",
+    "price": 75,
+    "image": "assets/images/lemonade.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Апельсиновий фреш",
+    "description": "Свіжовичавлений сік із соковитих апельсинів.",
+    "price": 95,
+    "image": "assets/images/orange_juice.jpg"
+  },
+  {
+    "id": 14,
+    "title": "Кава капучино",
+    "description": "Ароматна кава еспресо з ніжною молочною пінкою.",
+    "price": 65,
+    "image": "assets/images/cappuccino.jpg"
+  }
+]
